@@ -24,6 +24,7 @@
     "cloudflare-warp"
     "discord"
     "docker-desktop"
+    "figma"
     "ghostty"
     "google-chrome"
     "mattermost"
