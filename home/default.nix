@@ -147,6 +147,9 @@
     background-blur = true;
     confirm-close-surface = false;
     copy-on-select = "clipboard";
+    keybind = [
+      "shift+enter=csi:13;2u"
+    ];
   };
 
   programs.tmux.enable = true;
@@ -180,6 +183,9 @@
   ];
   programs.tmux.extraConfig = ''
     set -ga terminal-overrides ",xterm-256color:Tc"
+
+    set -g extended-keys on
+    set -g extended-keys-format csi-u
 
     set -g status-position top
     set -g status-justify "absolute-centre"
