@@ -41,7 +41,7 @@
     "cloudflared"
     "pnpm"
     {
-      name = "anomalyco/tap/opencode";
+      name = "anomalyco/tap/opencode-v2";
       trusted = true;
     }
     "uv"
