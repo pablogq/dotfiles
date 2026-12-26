@@ -21,6 +21,7 @@
   homebrew.casks = [
     "1password"
     "citrix-workspace"
+    "claude-code"
     "cloudflare-warp"
     "discord"
     "docker-desktop"

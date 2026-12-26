@@ -28,7 +28,6 @@
     go
     lazygit
     nil
-    rover
     ripgrep
     sqlite
     nerd-fonts.fira-code
